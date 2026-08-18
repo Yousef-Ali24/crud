@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "ipad",
+    "desc": "Gaming ipad",
+    "price": 52200
+  },
+  {
+    "id": 2,
+    "name": "laptop",
+    "desc": "Strong processor laptop",
+    "price": 60000
+  },
+  {
+    "id": 3,
+    "name": "mobile",
+    "desc": "Gaming mobile",
+    "price": 30000
+  },
+  {
+    "id": 4,
+    "name": "headphone",
+    "desc": "cool headphone",
+    "price": 5000
+  }
+]
